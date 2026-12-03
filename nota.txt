@@ -1,0 +1,3 @@
+Paso 1: leer el archivo .txt y almacenarlo en un objecto con un indice (listo);
+
+Paso 2: Manana, verificar con nuestra key cual se repite con mas frecuencia, y asi la key que se repita mas, ordenarlo de mayor a menor y multiplicarlo y nos dara la respuesta del acertijo del dia 1.
